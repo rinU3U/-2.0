@@ -1,0 +1,6 @@
+{
+  "name": "轻轨沿线居民心理健康与都市空间综合服务系统",
+  "description": "江城市地铁4号线高架桥段认知偏移空间维稳与张伟反向观测解密交互系统",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
